@@ -450,4 +450,19 @@ G.coast=function(stage,bar){
 };
 
 $$('[data-demo]').forEach(function(a){a.addEventListener('click',function(){addXP(5)})});
+
+/* background music: CC0 loop, starts only on click */
+(function(){
+  var b=$('#bgm');if(!b)return;var a=null;
+  function off(){if(a)a.pause();b.setAttribute('aria-pressed','false');b.textContent='♪ Play music'}
+  b.addEventListener('click',function(){
+    if(!a){a=new Audio('%%music%%');a.loop=true;a.volume=.55}
+    if(b.getAttribute('aria-pressed')==='true'){off();return}
+    stopMusic();
+    a.play().then(function(){b.setAttribute('aria-pressed','true');b.textContent='■ Stop music'},function(){b.textContent='♪ Sound blocked'});
+  });
+  $$('.play').forEach(function(p){p.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')off()})});
+  $('#mute').addEventListener('click',function(){if(a)a.muted=muted});
+})();
+
 })();
