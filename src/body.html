@@ -1,0 +1,251 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="m-taxi" viewBox="0 0 100 80"><rect x="30" y="4" width="40" height="12" rx="4" fill="#ffd60a" stroke="#0a0a1f" stroke-width="4"/><path d="M26 44 L34 20 H66 L74 44Z" fill="#9ee7ff" stroke="#0a0a1f" stroke-width="4" stroke-linejoin="round"/><rect x="6" y="40" width="88" height="28" rx="10" fill="#ffd60a" stroke="#0a0a1f" stroke-width="4"/><rect x="40" y="48" width="20" height="8" rx="3" fill="#fff" stroke="#0a0a1f" stroke-width="3"/><circle cx="28" cy="70" r="11" fill="#0a0a1f"/><circle cx="72" cy="70" r="11" fill="#0a0a1f"/><circle cx="28" cy="70" r="4" fill="#fff"/><circle cx="72" cy="70" r="4" fill="#fff"/></symbol>
+  <symbol id="m-raccoon" viewBox="0 0 100 100"><circle cx="24" cy="24" r="12" fill="#b8bccf" stroke="#0a0a1f" stroke-width="4"/><circle cx="76" cy="24" r="12" fill="#b8bccf" stroke="#0a0a1f" stroke-width="4"/><ellipse cx="50" cy="56" rx="40" ry="34" fill="#b8bccf" stroke="#0a0a1f" stroke-width="4"/><rect x="14" y="40" width="72" height="22" rx="11" fill="#0a0a1f"/><circle cx="34" cy="51" r="7" fill="#fff"/><circle cx="66" cy="51" r="7" fill="#fff"/><circle cx="36" cy="52" r="3" fill="#0a0a1f"/><circle cx="64" cy="52" r="3" fill="#0a0a1f"/><ellipse cx="50" cy="70" rx="8" ry="6" fill="#0a0a1f"/><path d="M40 80 Q50 88 60 80" stroke="#0a0a1f" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="m-frog" viewBox="0 0 100 100"><ellipse cx="50" cy="62" rx="42" ry="30" fill="#3ddc84" stroke="#0a0a1f" stroke-width="4"/><circle cx="30" cy="32" r="16" fill="#3ddc84" stroke="#0a0a1f" stroke-width="4"/><circle cx="70" cy="32" r="16" fill="#3ddc84" stroke="#0a0a1f" stroke-width="4"/><circle cx="30" cy="32" r="8" fill="#fff"/><circle cx="70" cy="32" r="8" fill="#fff"/><circle cx="32" cy="33" r="4" fill="#0a0a1f"/><circle cx="68" cy="33" r="4" fill="#0a0a1f"/><path d="M26 66 Q50 84 74 66" stroke="#0a0a1f" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="38" cy="56" r="3" fill="#0a0a1f"/><circle cx="62" cy="56" r="3" fill="#0a0a1f"/></symbol>
+  <symbol id="m-card" viewBox="0 0 100 100"><rect x="14" y="10" width="72" height="80" rx="12" fill="#fff" stroke="#0a0a1f" stroke-width="4" transform="rotate(-8 50 50)"/><g transform="rotate(-8 50 50)"><rect x="26" y="24" width="48" height="8" rx="4" fill="#0a0a1f"/><rect x="26" y="40" width="34" height="6" rx="3" fill="#b8bccf"/><circle cx="50" cy="68" r="14" fill="#19e3a5" stroke="#0a0a1f" stroke-width="4"/><path d="M43 68 L48 74 L58 62" stroke="#0a0a1f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <symbol id="m-house" viewBox="0 0 100 100"><rect x="18" y="46" width="64" height="44" fill="#ffb199" stroke="#0a0a1f" stroke-width="4"/><path d="M8 50 L50 12 L92 50Z" fill="#ff3d8b" stroke="#0a0a1f" stroke-width="4" stroke-linejoin="round"/><rect x="42" y="62" width="16" height="28" fill="#0a0a1f"/><rect x="24" y="56" width="14" height="14" fill="#9ee7ff" stroke="#0a0a1f" stroke-width="3"/><rect x="62" y="56" width="14" height="14" fill="#9ee7ff" stroke="#0a0a1f" stroke-width="3"/></symbol>
+  <symbol id="m-coin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#ffd60a" stroke="#0a0a1f" stroke-width="5"/><circle cx="50" cy="50" r="28" fill="none" stroke="#0a0a1f" stroke-width="3"/><path d="M50 30v40M40 40q10-8 20 0M40 60q10 8 20 0" stroke="#0a0a1f" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+ </defs>
+</svg>
+
+<div class="guide" id="guide" aria-hidden="true"><div class="gsay" id="gsay"></div><div class="gman"><div class="gshadow"></div><div class="garm back"></div><div class="gleg l"></div><div class="gleg r"></div><div class="gtorso">AI</div><div class="garm front"><i class="gstick"></i></div><div class="gneck"></div><img class="ghead %%headcls%%" alt="" src="%%me_head%%"></div></div>
+<div class="hud" role="status">
+ <b>PLAYER 1</b><span class="lv" id="lvname">Visitor · LVL 1</span>
+ <div class="xp" aria-label="XP"><i id="xpbar"></i></div>
+ <span class="lv">🥚 <span id="eggs">0</span>/6</span>
+ <a class="runaway" href="https://www.youtube.com/results?search_query=Kanye+West+Runaway" target="_blank" rel="noopener" title="Opens the song in a new tab">♪ Runaway ↗</a>
+ <button id="mute" type="button" aria-pressed="false">🔊 Sound on</button>
+</div>
+
+<header class="hero wrap" data-guide="Hi, I'm Valentin. I build AI products. Start here, then pick a level.">
+ <div class="stickers" aria-hidden="false">
+  <div class="stk" data-say="Vroom! Ask me about rides"><svg viewBox="0 0 100 80"><use href="#m-taxi"/></svg></div>
+  <div class="stk" data-say="Ribbit. I passed review."><svg viewBox="0 0 100 100"><use href="#m-frog"/></svg></div>
+  <div class="stk" data-say="Nobody's watching…" data-egg="raccoon"><svg viewBox="0 0 100 100"><use href="#m-raccoon"/></svg></div>
+  <div class="stk" data-say="Swipe right on me"><svg viewBox="0 0 100 100"><use href="#m-card"/></svg></div>
+ </div>
+ <div class="top">
+ <figure class="me"><img alt="Valentin with a sun conure" src="%%me_hero%%"><figcaption>Player 1 (and a very orange friend)</figcaption></figure>
+ <section class="about" aria-label="About me">
+  <h2>Valentin A.</h2>
+  <p class="role-line">AI product builder · vibe coder · aiming at AI platform engineer roles</p>
+  <p>Based in Vietnam (UTC+7). I turn ideas into working products with Claude Code and LLM APIs: bots, apps and games. Russian and English (working level).</p>
+  <div class="cols2">
+   <div>
+    <h3>Character</h3>
+    <ul>
+     <li>Hands-on and fast: a working version first, then iterate on feedback.</li>
+     <li>I verify before I say "done": self-tests, simulations, real devices.</li>
+     <li>Product eye for niches and markets: Montenegro, Vietnam, US remote.</li>
+     <li>Likes bold design and small hidden details (try the easter eggs).</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Experience</h3>
+    <ul>
+     <li><b>2026 to now · independent builder.</b></li>
+     <li>MonteGO taxi app (iOS, Android, driver app, web): live.</li>
+     <li>2 slot games on Stake Engine: accepted and published.</li>
+     <li>Lead bot for transfer drivers; rentals bot with live site; Job Swipe.</li>
+     <li>VibeBot (Telegram agent), X Copilot (Chrome extension).</li>
+    </ul>
+   </div>
+  </div>
+  <div class="chips"><span>Python</span><span>JavaScript</span><span>Svelte</span><span>PixiJS</span><span>Flutter</span><span>Supabase</span><span>Telegram API</span><span>LLM APIs</span><span>Docker</span></div>
+  <p class="cta-line">Telegram <b>@vantinabasov</b> · <span class="mailsel">valessimus@gmail.com</span> <button type="button" class="copy" id="copymail">Copy email</button> <a class="tg" href="https://t.me/vantinabasov" target="_blank" rel="noopener">Open Telegram</a></p>
+ </section>
+</div>
+ <span class="tag" id="tag">Open to AI platform engineer roles</span>
+ <h1 id="h1" class="glitch">I ship <span class="hl">AI products</span> real people already use.</h1>
+ <p class="lead">Telegram bots with LLMs inside, a taxi app in both app stores, two slot games live on Stake. Built with Claude Code, checked with tests. Every project below has a game. Play them.</p>
+ <ul class="power">
+  <li><b>2</b><span>slot games accepted and published on Stake Engine</span></li>
+  <li><b>1</b><span>taxi app (MonteGO) on App Store and Google Play</span></li>
+  <li><b>12</b><span>languages in the transfer bot's group discovery</span></li>
+  <li><b>5</b><span>playable demos on this page</span></li>
+ </ul>
+ <div><a class="btn" href="#work">▶ Press start</a></div>
+</header>
+
+<div class="marq" aria-hidden="true"><div>★ AI PLATFORM ENGINEER ★ BOTS WITH LLM INSIDE ★ TAXI APP IN BOTH STORES ★ 2 SLOT GAMES LIVE ON STAKE ★ TESTS BEFORE "DONE" ★ PLAY THE DEMOS ★ 6 SECRETS HIDDEN ★ AI PLATFORM ENGINEER ★ BOTS WITH LLM INSIDE ★ TAXI APP IN BOTH STORES ★ 2 SLOT GAMES LIVE ON STAKE ★ PLAY THE DEMOS ★</div></div>
+
+<main class="wrap" id="work">
+ <div class="sec-h"><h2>Choose your level</h2><p>Each project has a cartridge. Insert it.</p></div>
+
+ <!-- LEVEL 1 -->
+ <article class="lvl night rv" data-guide="Level 1: reads Telegram and Facebook groups in 12 languages. Play Lead Rush.">
+  <div class="lvl-top"><span class="lvl-n">LEVEL 1</span><span class="status">Working, in development</span></div>
+  <div class="lvl-grid">
+   <div class="info">
+    <h3>Transfer-request bot, Montenegro</h3>
+    <button class="play" data-theme="taxi" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span class="t">♪ Play theme</span></button>
+    <p><b>Problem:</b> ride requests are buried in hundreds of Telegram and Facebook groups, in a dozen languages, next to drivers' own ads.</p>
+    <p><b>Solution:</b> the bot reads public groups, an LLM decides "passenger or advert", translates the request and sends the driver a short card.</p>
+    <ul>
+     <li>~370 Facebook and ~215 Telegram discovery queries, resumable</li>
+     <li>Driver controls: freshness window (30 min to 24 h), digest, stop</li>
+     <li>Admin approves new drivers by button; /stats, /groups, /fb, /test</li>
+     <li>Catches up on the last 24 h at startup. 5 test modules, Docker</li>
+    </ul>
+    <div class="chips"><span>Python</span><span>Telegram API</span><span>LLM classification</span><span>Browser automation</span><span>Docker</span></div>
+   </div>
+   <div class="arcade">
+    <button class="cart" data-game="rush" type="button"><div class="fig"><svg viewBox="0 0 100 80"><use href="#m-taxi"/></svg></div><span class="go">▶ LEAD RUSH</span><small>Catch ride requests, dodge driver ads</small></button>
+    <div class="stage" hidden></div>
+    <div class="peek">
+     <div class="row"><span class="ty">💶 WITH PRICE · 12 min ago</span><span class="pill">60 €</span></div>
+     <div><b>🚕 Podgorica airport → Kotor</b></div>
+     <div>📅 Fri 10.10 at 19:00 · 👥 4 · 🧳 2 bags</div>
+     <div class="tr">📝 Need a taxi from Podgorica airport to Kotor on Friday evening, 4 people, budget 60 euro</div>
+     <details><summary>🌐 Original (English)</summary><div class="meta">"Need a taxi from the airport in Podgorica to Kotor Friday evening, 4 ppl, 60 eur budget"</div></details>
+     <div class="meta" style="margin-top:6px">📍 Telegram · "Budva Expats" · Kotor<br>👤 John · 📞 +382 ••• ••• (masked)</div>
+     <span class="mbtn">✉️ Write to author</span><span class="mbtn">🔗 Open post</span>
+    </div>
+    <div class="peek"><div class="row"><span class="ty">🔎 NO PRICE · 3 min ago</span><span class="pill">NEW</span></div><b>🚕 Tivat airport → Budva</b> · 👥 2 · today 16:30<div class="meta">📍 Facebook · "Montenegro Transfers" · translated from Serbian</div></div>
+   </div>
+  </div>
+ </article>
+
+ <!-- LEVEL 2 -->
+ <article class="lvl coast rv" data-guide="Level 2: MonteGO is live in both stores. Real screens below, game on the right.">
+  <div class="lvl-top"><span class="lvl-n">LEVEL 2</span><span class="status">Live in App Store and Google Play</span></div>
+  <div class="lvl-grid">
+   <div class="info">
+    <h3>MonteGO, taxi and transfer app</h3>
+    <button class="play" data-theme="montego" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span class="t">♪ Play theme</span></button>
+    <p><b>What:</b> ride-hailing for Montenegro with a separate driver app. Rider app on iOS and Android, a website, scheduled rides, airport transfers.</p>
+    <div class="links"><a href="https://montego.app/" target="_blank" rel="noopener">Website</a><a href="https://apps.apple.com/app/id6744988294" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.montegotaxi.montegotaxi" target="_blank" rel="noopener">Google Play</a><a href="https://play.google.com/store/apps/details?id=app.montegotaxi.montegopartner" target="_blank" rel="noopener">Driver app</a></div>
+    <div class="chips"><span>Mobile</span><span>iOS</span><span>Android</span><span>Web</span><span>Driver app</span></div>
+   </div>
+   <div class="arcade">
+    <button class="cart" data-game="coast" type="button"><div class="fig"><svg viewBox="0 0 100 80"><use href="#m-taxi"/></svg></div><span class="go">▶ ACCEPT &amp; DRIVE</span><small>Take a ride request, pick up the rider, drive them there.</small></button>
+    <div class="stage" hidden></div>
+   </div>
+  </div>
+  <div class="gal ph">
+   <figure><img alt="MonteGO welcome screen" src="%%mg_welcome%%"><figcaption>Welcome</figcaption></figure>
+   <figure><img alt="MonteGO home screen" src="%%mg_home%%"><figcaption>Home</figcaption></figure>
+   <figure><img alt="MonteGO ride screen" src="%%mg_ride%%"><figcaption>Ride</figcaption></figure>
+   <figure><img alt="MonteGO schedule screen" src="%%mg_schedule%%"><figcaption>Schedule</figcaption></figure>
+   <figure><img alt="MonteGO driver screen" src="%%mg_driver%%"><figcaption>Driver</figcaption></figure>
+  </div>
+ </article>
+
+ <!-- LEVEL 3 -->
+ <article class="lvl vault rv" data-guide="Level 3: two slots live on Stake. These buttons open the real games, with play money.">
+  <div class="lvl-top"><span class="lvl-n">LEVEL 3</span><span class="status">Accepted and published on Stake Engine</span></div>
+  <div class="lvl-grid">
+   <div class="info">
+    <h3>Slot games: Vault Break 10K and Frog Forecast</h3>
+    <button class="play" data-theme="slots" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span class="t">♪ Play theme</span></button>
+    <p><b>Problem:</b> Vault Break was rejected in review. <b>Solution:</b> fixed social-mode wording, replay window, bonus text overflow and a win-celebration bug. Resubmitted, accepted. Frog Forecast passed too.</p>
+    <ul>
+     <li>6 screen sizes from 400×225 to 1280×720, portrait too</li>
+     <li>4 × 20,000 simulated rounds, zero view mismatches</li>
+     <li>Mock RGS memory: 6.9 GB → 696 MB (about 250 MB RAM)</li>
+     <li>Maths and code written with Claude through prompts, against my requirements and checks</li>
+    </ul>
+    <div class="chips"><span>Svelte</span><span>PixiJS</span><span>Vite</span><span>Storybook</span><span>Node</span><span>Python</span></div>
+   </div>
+   <div class="arcade">
+    <div class="realdemo">
+     <div class="rd-fig"><svg viewBox="0 0 100 100"><use href="#m-raccoon"/></svg><svg viewBox="0 0 100 100"><use href="#m-frog"/></svg></div>
+     <a class="rd-btn" data-real="vault" href="demos/vault/index.html" target="_blank" rel="noopener">▶ PLAY VAULT BREAK 10K</a>
+     <a class="rd-btn alt" data-real="frog" href="demos/frog/index.html" target="_blank" rel="noopener">▶ PLAY FROG FORECAST</a>
+     <small>The real game builds, run against rounds drawn from the real math (true weights, a sample of draws). Play money, nothing is wagered. Opens in a new tab.</small>
+    </div>
+   </div>
+  </div>
+  <div class="gal">
+   <figure><img alt="Vault Break 10K base game" src="%%vb1%%"><figcaption>Vault Break 10K · base game</figcaption></figure>
+   <figure><img alt="Vault Break 10K intro" src="%%vb2%%"><figcaption>Intro cards</figcaption></figure>
+   <figure><img alt="Vault Break 10K free spins intro" src="%%vb3%%"><figcaption>Bonus intro</figcaption></figure>
+   <figure><img alt="Vault Break 10K total win" src="%%vb4%%"><figcaption>Total win</figcaption></figure>
+   <figure><img alt="Frog Forecast gameplay" src="%%fr1%%"><figcaption>Frog Forecast · play</figcaption></figure>
+   <figure><img alt="Frog Forecast portrait" src="%%fr2%%"><figcaption>Frog Forecast · portrait</figcaption></figure>
+  </div>
+ </article>
+
+ <!-- LEVEL 4 -->
+ <article class="lvl jobs rv" data-guide="Level 4: Job Swipe. 1,380 jobs collected. Can you spot the scams?">
+  <div class="lvl-top"><span class="lvl-n">LEVEL 4</span><span class="status">Working</span></div>
+  <div class="lvl-grid">
+   <div class="info">
+    <h3>Job Swipe</h3>
+    <button class="play" data-theme="jobs" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span class="t">♪ Play theme</span></button>
+    <p><b>Problem:</b> remote-job hunting across many boards is slow and noisy.</p>
+    <p><b>Solution:</b> a collector and scorer plus a swipe app that runs without a server.</p>
+    <ul>
+     <li>5 sources, ~770 jobs per pass, 1,380 stored</li>
+     <li>Scoring by role, pay in USD/month, freshness. Self-test 19/19</li>
+     <li>Duplicate removal across boards, still-open check</li>
+     <li>Draft-only: nothing is sent without my confirmation</li>
+    </ul>
+    <div class="chips"><span>Python</span><span>SQLite</span><span>JavaScript</span><span>PWA</span></div>
+    <div class="links"><a data-demo="1" href="demos/jobswipe/index.html" target="_blank" rel="noopener">Open the full demo</a></div>
+   </div>
+   <div class="arcade">
+    <button class="cart" data-game="swipe" type="button"><div class="fig"><svg viewBox="0 0 100 100"><use href="#m-card"/></svg></div><span class="go">▶ SCAM OR JOB?</span><small>Swipe right on real jobs, left on scams.</small></button>
+    <div class="stage" hidden></div>
+   </div>
+  </div>
+   <div class="jsd-wrap">
+   <div class="jsd" id="jsd" aria-label="Job Swipe basic demo">
+    <div class="jsd-bar"><b>Job Swipe 🎈</b><nav><button type="button" data-t="feed" class="on">Feed</button><button type="button" data-t="queue">Queue <i id="jq">0</i></button></nav></div>
+    <div class="jsd-body"></div>
+    <div class="jsd-note">Basic demo with sample jobs. The real app collects ~770 per pass from 5 boards.</div>
+   </div>
+   <div class="gal ph jsd-shots">
+    <figure><img alt="Job Swipe real UI: feed" src="%%js_feed%%"><figcaption>Real UI · feed</figcaption></figure>
+    <figure><img alt="Job Swipe real UI: queue" src="%%js_queue%%"><figcaption>Real UI · queue</figcaption></figure>
+   </div>
+  </div>
+ </article>
+
+ <!-- LEVEL 5 -->
+ <article class="lvl rent rv" data-guide="Level 5: price parser, self-test 36 out of 36. The new site is live, open it.">
+  <div class="lvl-top"><span class="lvl-n">LEVEL 5</span><span class="status">Working, new site live</span></div>
+  <div class="lvl-grid">
+   <div class="info">
+    <h3>Rental-listings bot, Vietnam</h3>
+    <button class="play" data-theme="rent" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span class="t">♪ Play theme</span></button>
+    <p><b>Problem:</b> cheap rentals in Nha Trang vanish within hours, spread across APIs and Facebook.</p>
+    <p><b>Solution:</b> collects public group posts and Marketplace listings through browser automation in my own logged-in session, plus Chotot and Muaban APIs, then builds map pages.</p>
+    <ul>
+     <li>Vietnamese price parser (tỷ, triệu, typos). Self-test 36/36</li>
+     <li>Filters for junk, outside-city and duplicates</li>
+     <li>Search profiles, run log, continuous loop, Telegram alerts</li>
+    </ul>
+    <div class="chips"><span>Python</span><span>Chotot / Muaban API</span><span>Playwright</span><span>Leaflet</span></div>
+   </div>
+   <div class="arcade">
+    <button class="cart" data-game="price" type="button"><div class="fig"><svg viewBox="0 0 100 100"><use href="#m-house"/></svg></div><span class="go">▶ PRICE PARSER</span><small>Read messy Vietnamese prices. Is it within budget?</small></button>
+    <div class="stage" hidden></div>
+   </div>
+  </div>
+   <div class="links" style="margin-top:14px"><a data-demo="1" href="demos/rentals/index.html" target="_blank" rel="noopener">Try the English demo</a><a href="https://nhatrang-studio.netlify.app" target="_blank" rel="noopener">Live site (Russian)</a></div>
+  <div class="gal"><figure><img style="height:auto;width:min(900px,86vw)" alt="Rental site: listing cards and map" src="%%rent_mid%%"><figcaption>Real site · photo cards with price badges, filters, map</figcaption></figure></div>
+ </article>
+
+ <div class="sec-h"><h2>Also built</h2></div>
+ <div class="mini">
+  <div class="box"><h3>VibeBot</h3><p>Telegram assistant with a server agent. Routes across 60+ LLMs, runs shell and test steps, admin-only tools, backup and /undo.</p></div>
+  <div class="box"><h3>X Copilot</h3><p>Chrome extension (MV3) that scores posts and drafts replies. Free-tier model fallback, drafts only, keys stay local.</p></div>
+  <div class="box"><h3>Design studio</h3><p>Local web tool: palette checker in OKLab with contrast, prompt builder, concept briefs.</p></div>
+ </div>
+
+ <div class="sec-h"><h2>How I work</h2></div>
+ <div class="mini">
+  <div class="box"><h3>Small checked steps</h3><ul><li>One step, one result I can verify</li><li>Self-tests and simulations before "done"</li></ul></div>
+  <div class="box"><h3>State in files</h3><ul><li>STATE, PLAN, MAP per project</li><li>A 1,000-line rulebook split into 109 sections and a 48-step plan</li></ul></div>
+  <div class="box"><h3>AI as the toolchain</h3><ul><li>Claude Code, parallel sessions, short handoff briefs</li><li>LLM APIs inside the products</li></ul></div>
+ </div>
+
+ <section class="game-c" id="contact" data-guide="Boss level. This is where you hire me.">
+  <h2>Boss level: hiring an AI platform engineer?</h2>
+  <p style="margin:0">Telegram: <a href="https://t.me/vantinabasov" target="_blank" rel="noopener"><code>@vantinabasov</code></a> · Email: <code>valessimus@gmail.com</code></p>
+  <div class="secret" id="secret" hidden>🎁 All 5 games cleared. Mention "arcade" in your message and I'll know you made it here.</div>
+ </section>
+</main>
+<footer class="wrap">Cards and prices are sample data; game demos use play money and simplified rules; slot and MonteGO images are real screens. <span class="hint" title="6 hidden: ↑↑↓↓←→←→BA · click the yellow tag 5 times · type TAXI · double-click the headline · find the coin · poke the raccoon 3 times">? 6 secrets hidden</span> <span id="coin" style="cursor:pointer;opacity:.4">●</span></footer>

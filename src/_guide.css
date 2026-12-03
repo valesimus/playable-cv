@@ -1,0 +1,25 @@
+
+/* photo + walking guide */
+.me{margin:0;position:relative;z-index:3;width:clamp(150px,34vw,230px);justify-self:start;transform:rotate(-3deg)}
+.me img{display:block;width:100%;height:auto;border:4px solid var(--ink);border-radius:18px;box-shadow:7px 7px 0 var(--sun),12px 12px 0 var(--pink)}
+.me figcaption{font-weight:800;font-size:12px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:10px;padding:3px 8px;position:absolute;left:-6px;bottom:-14px;transform:rotate(2deg)}
+@media (min-width:821px){.me{position:absolute;right:2%;top:34px;width:290px;transform:rotate(3deg)}.hero h1{max-width:62%}.lead{max-width:44ch}.stk:nth-child(1){right:30%;top:0}.stk:nth-child(2){right:42%;top:70%}.stk:nth-child(3){right:4%;top:84%}.stk:nth-child(4){right:21%;top:88%}}
+.guide{position:fixed;z-index:55;bottom:calc(8px + env(safe-area-inset-bottom,0px));left:12px;width:84px;pointer-events:none;transition:left 1.6s cubic-bezier(.45,.05,.3,1)}
+.gman{position:relative;height:150px;animation:idle 2.4s ease-in-out infinite}
+.ghead{width:64px;height:64px;border-radius:50%;border:4px solid var(--ink);background-size:cover;background-position:center;position:absolute;left:10px;top:0;box-shadow:3px 3px 0 var(--ink);z-index:2}
+.gbody{position:absolute;left:14px;top:58px;width:48px;height:52px;background:#fff;border:4px solid var(--ink);border-radius:14px 14px 8px 8px;z-index:1}
+.garm{position:absolute;top:6px;left:36px;width:44px;height:6px;background:var(--ink);border-radius:3px;transform-origin:2px 3px;transform:rotate(var(--arm,-35deg));transition:transform .5s}
+.garm::after{content:"";position:absolute;right:-6px;top:-4px;width:12px;height:12px;border-radius:50%;background:#ffd60a;border:3px solid var(--ink)}
+.glegs i{position:absolute;top:108px;width:12px;height:36px;background:var(--ink);border-radius:6px;transform-origin:6px 0}
+.glegs i:nth-child(1){left:22px}.glegs i:nth-child(2){left:44px}
+.guide.walk .glegs i:nth-child(1){animation:lega .3s linear infinite}
+.guide.walk .glegs i:nth-child(2){animation:lega .3s linear infinite reverse}
+.guide.walk .gman{animation:bob .3s linear infinite}
+.guide.flip .gman{transform:scaleX(-1)}
+@keyframes lega{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(28deg)}}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes idle{50%{transform:translateY(-3px)}}
+.gsay{position:absolute;bottom:156px;left:0;width:max-content;max-width:min(260px,64vw);background:#fff;color:var(--ink);font-weight:800;font-size:13px;line-height:1.35;border:3px solid var(--ink);border-radius:14px;padding:8px 11px;box-shadow:4px 4px 0 var(--pink);opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.gsay.on{opacity:1;transform:none}
+.guide.right .gsay{left:auto;right:0}
+@media (max-width:820px){.guide{transform:scale(.72);transform-origin:bottom left}.guide.right{transform-origin:bottom right}.gsay{font-size:12px}}
