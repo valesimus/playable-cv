@@ -378,7 +378,7 @@ G.price=function(stage,bar){
 
 
 (function(){var b=$('#copymail');if(!b)return;b.addEventListener('click',function(){
-  var t='valessimus@gmail.com';var ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy email'},1500)};
+  var t='valesimus@gmail.com';var ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy email'},1500)};
   try{navigator.clipboard.writeText(t).then(ok,function(){var r=document.createRange();r.selectNode($('.mailsel'));var s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(e){}
 })})();
 

@@ -35,14 +35,14 @@ if 'class="top"' not in h:
    </div>
   </div>
   <div class="chips"><span>Python</span><span>JavaScript</span><span>Svelte</span><span>PixiJS</span><span>Flutter</span><span>Supabase</span><span>Telegram API</span><span>LLM APIs</span><span>Docker</span></div>
-  <p class="cta-line">Telegram <b>@vantinabasov</b> · <span class="mailsel">valessimus@gmail.com</span> <button type="button" class="copy" id="copymail">Copy email</button> <a class="tg" href="https://t.me/vantinabasov" target="_blank" rel="noopener">Open Telegram</a></p>
+  <p class="cta-line">Telegram <b>@vantinabasov</b> · <span class="mailsel">valesimus@gmail.com</span> <button type="button" class="copy" id="copymail">Copy email</button> <a class="tg" href="https://t.me/vantinabasov" target="_blank" rel="noopener">Open Telegram</a></p>
  </section>
 </div>
 '''
     h=h.replace('<span class="tag" id="tag">',about+' <span class="tag" id="tag">',1)
     # contact block
     h=h.replace('<p style="margin:0">Telegram: <code>@your_handle</code> · Email: <code>you@example.com</code> · GitHub: <code>github.com/your-name</code></p>',
-      '<p style="margin:0">Telegram: <a href="https://t.me/vantinabasov" target="_blank" rel="noopener"><code>@vantinabasov</code></a> · Email: <code>valessimus@gmail.com</code></p>',1)
+      '<p style="margin:0">Telegram: <a href="https://t.me/vantinabasov" target="_blank" rel="noopener"><code>@vantinabasov</code></a> · Email: <code>valesimus@gmail.com</code></p>',1)
     # Runaway link in HUD
     h=h.replace('<button id="mute" type="button" aria-pressed="false">','<a class="runaway" href="https://www.youtube.com/results?search_query=Kanye+West+Runaway" target="_blank" rel="noopener" title="Opens the song in a new tab">♪ Runaway ↗</a>\n <button id="mute" type="button" aria-pressed="false">',1)
     wr('body.html',h)
@@ -71,7 +71,7 @@ j=rd('game.js')
 if 'copymail' not in j:
     add='''
 (function(){var b=$('#copymail');if(!b)return;b.addEventListener('click',function(){
-  var t='valessimus@gmail.com';var ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy email'},1500)};
+  var t='valesimus@gmail.com';var ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy email'},1500)};
   try{navigator.clipboard.writeText(t).then(ok,function(){var r=document.createRange();r.selectNode($('.mailsel'));var s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(e){}
 })})();
 '''
