@@ -324,10 +324,10 @@ G.price=function(stage,bar){
   var gd=$('#guide'),say=$('#gsay');if(!gd)return;
   var targets=$$('[data-guide]'),curT=null,side=0,wtimer=null,sayTimer=null;
   function place(t){
-    var W=document.documentElement.clientWidth,gw=120*(W<=820?.7:1);
+    var W=document.documentElement.clientWidth,gw=120;
     side=1-side;var right=side===1;
     gd.classList.toggle('right',right);gd.classList.toggle('flip',right);
-    gd.style.left=(right?Math.max(8,W-gw-16):12)+'px';
+    gd.style.left=(right?Math.max(4,W-gw-6):12)+'px';
     gd.classList.add('walk');$('.garm.front',gd).classList.remove('pt');say.classList.remove('on');
     clearTimeout(wtimer);clearTimeout(sayTimer);
     wtimer=setTimeout(function(){gd.classList.remove('walk');

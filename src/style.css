@@ -296,3 +296,5 @@ footer{padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px));color:#b9bde3
 .mgo-m b{font-family:var(--display);font-size:34px;display:block;color:#5b3fd1}
 .mgo-m small{color:var(--mute);font-weight:700}
 .stage .mgo-h{display:block}
+
+@media (max-width:820px){.guide{transform:scale(.58)!important}.gsay{max-width:min(230px,calc(100vw - 24px));bottom:230px}}
