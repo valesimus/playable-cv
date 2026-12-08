@@ -301,3 +301,27 @@ footer{padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px));color:#b9bde3
 
 .bgm{background:var(--mint);color:var(--ink);border:2px solid var(--ink);border-radius:10px;font-weight:800;font-size:13px;padding:3px 10px;cursor:pointer}
 .bgm[aria-pressed="true"]{background:var(--sun)}
+
+/* ops / customer success additions */
+.kpis{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 10px}
+.kpi{background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:12px;padding:5px 12px;box-shadow:3px 3px 0 var(--ink)}
+.kpi b{display:block;font:800 20px var(--display)}.kpi span{font-size:12px;font-weight:800}
+.seg{display:inline-flex;border:3px solid var(--ink);border-radius:12px;overflow:hidden;margin:4px 0 10px}
+.seg button{border:0;background:#fff;color:var(--ink);font:800 13px var(--body);padding:5px 12px;cursor:pointer}
+.seg button+button{border-left:3px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--sun)}
+body[data-lens="ops"] .cs-only{display:none}
+body[data-lens="cs"] .ops-only{display:none}
+.flow{margin:6px 0 0;padding-left:20px}.flow li{margin-bottom:5px;color:var(--ink)}.flow li.plan{color:var(--mute);font-style:italic}
+.sl{display:grid;gap:10px;margin-bottom:8px}
+.sl label{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-weight:700;font-size:14px;color:var(--ink)}
+.sl .w{font-weight:600;color:var(--mute)}
+.sl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--blue)}
+.presets{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.presets button{border:3px solid var(--ink);background:#fff;color:var(--ink);border-radius:10px;padding:3px 10px;font:800 12px var(--body);cursor:pointer}
+.score{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:3px solid var(--ink);border-radius:14px;padding:10px 12px;background:var(--chip)}
+.score b{font:800 36px var(--display);color:var(--ink)}
+.band{font-weight:800;border-radius:8px;padding:2px 10px;border:2px solid var(--ink)}
+.band.g{background:#b6f5dd;color:#0a0a1f}.band.y{background:#ffe27a;color:#0a0a1f}.band.r{background:#ffc2d6;color:#0a0a1f}
+.box .note{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.score .note{flex:1 1 100%;margin:0}

@@ -37,7 +37,7 @@ function confetti(){
 }
 function done(name,score){
   if(!played[name]){played[name]=1;addXP(20)}
-  if(Object.keys(played).length>=5){var s=$('#secret');if(s&&s.hidden){s.hidden=false;badge('🎁 Secret unlocked');confetti()}}
+  if(Object.keys(played).length>=4){var s=$('#secret');if(s&&s.hidden){s.hidden=false;badge('🎁 Secret unlocked');confetti()}}
 }
 
 /* ---------- audio: music themes and sfx (synth only) ---------- */
@@ -463,6 +463,30 @@ $$('[data-demo]').forEach(function(a){a.addEventListener('click',function(){addX
   });
   $$('.play').forEach(function(p){p.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')off()})});
   $('#mute').addEventListener('click',function(){if(a)a.muted=muted});
+})();
+
+
+/* role switch (#ops / #cs) and health score */
+(function(){
+  function lens(v,push){
+    if(['all','ops','cs'].indexOf(v)<0)v='all';
+    document.body.setAttribute('data-lens',v);
+    $$('.seg button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lens')===v?'true':'false')});
+    if(push){try{history.replaceState(null,'',v==='all'?location.pathname+location.search:'#'+v)}catch(e){}}
+  }
+  $$('.seg button').forEach(function(b){b.addEventListener('click',function(){lens(b.getAttribute('data-lens'),true);sfx('tick')})});
+  var h=(location.hash||'').slice(1);if(h==='ops'||h==='cs')lens(h,false);
+  var P=$('#hp'),R=$('#hr'),O=$('#ho');if(!P)return;
+  function score(){
+    var s=Math.round(P.value*.4+R.value*.3+O.value*.3),b=$('#hband'),a=$('#hact');
+    $('#hscore').textContent=s;
+    if(s>=75){b.className='band g';b.textContent='Green';a.textContent='Ask for a reference or an expansion conversation. Keep the quarterly review.'}
+    else if(s>=50){b.className='band y';b.textContent='Yellow';a.textContent='Book a call this week. Find which goal is stuck and agree one next step.'}
+    else{b.className='band r';b.textContent='Red';a.textContent='Escalate to the founder today. Write a rescue plan with dates.'}
+  }
+  [P,R,O].forEach(function(e){e.addEventListener('input',score)});
+  $$('.presets button').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-p').split(',');P.value=v[0];R.value=v[1];O.value=v[2];score();sfx('tick')})});
+  score();
 })();
 
 })();
